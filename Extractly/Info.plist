@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!--
+	  Extra Info.plist entries. Xcode still generates the standard ones
+	  (GENERATE_INFOPLIST_FILE = YES) and merges this file in.
+	-->
+
+	<!-- Menu-bar app: no Dock icon and no app menu. Extractly lives in the menu bar. -->
+	<key>LSUIElement</key>
+	<true/>
+
+	<!--
+	  NSServices tells macOS: "Extractly offers a Services action for ZIP files."
+	  Finder then shows it when you right-click a .zip.
+	-->
+	<key>NSServices</key>
+	<array>
+		<dict>
+			<!-- Text shown in Finder's right-click menu -->
+			<key>NSMenuItem</key>
+			<dict>
+				<key>default</key>
+				<string>Extractly: Extract To…</string>
+			</dict>
+			<!-- Name of the Swift method to call: extractZip(_:userData:error:) -->
+			<key>NSMessage</key>
+			<string>extractZip</string>
+			<!-- Which app receives the request -->
+			<key>NSPortName</key>
+			<string>Extractly</string>
+			<!-- Only offer this for ZIP files -->
+			<key>NSSendFileTypes</key>
+			<array>
+				<string>public.zip-archive</string>
+			</array>
+			<!-- An (empty) context lets macOS show the item without manual enabling -->
+			<key>NSRequiredContext</key>
+			<dict/>
+		</dict>
+	</array>
+</dict>
+</plist>
