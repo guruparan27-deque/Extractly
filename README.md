@@ -12,7 +12,7 @@ A lightweight, native macOS menu-bar utility. Right-click a ZIP, choose **Extrac
 ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
 
 [Download v1.0.0](https://github.com/guruparan27-deque/Extractly/releases/tag/v1.0.0) · [Build from source](#building-from-source) · [How it works](#how-it-works)
-**Demo Video:** [Watch Extractly in action](YOUR_VIDEO_LINK)
+[Watch Extractly in action](YOUR_VIDEO_LINK)
 
 </div>
 
