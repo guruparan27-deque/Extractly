@@ -12,32 +12,13 @@ A lightweight, native macOS menu-bar utility. Right-click a ZIP, choose **Extrac
 ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
 
 [Download v1.0.0](https://github.com/guruparan27-deque/Extractly/releases/tag/v1.0.0) · [Build from source](#building-from-source) · [How it works](#how-it-works)
+**Demo Video:** [Watch Extractly in action](YOUR_VIDEO_LINK)
 
 </div>
 
 ---
 
-## Screenshots and demo
 
-### Menu Bar and Settings
-
-| Menu-bar popover | Settings |
-| :---: | :---: |
-| <img src="ExtractlyUITests/Screenshots/menu_bar.png" alt="Extractly menu-bar popover" width="420"> | <img src="ExtractlyUITests/Screenshots/settings.png" alt="Extractly Settings window" width="420"> |
-
-### Extraction Workflow
-
-| Finder right-click menu | Choose a destination |
-| :---: | :---: |
-| <img src="ExtractlyUITests/Screenshots/extractly_extract.png" alt="Finder context menu showing Extractly Extract To" width="280"> | <img src="ExtractlyUITests/Screenshots/folder_choose.png" alt="Native folder picker" width="480"> |
-| **Extraction progress** | **Extracted folder in Finder** |
-| <img src="ExtractlyUITests/Screenshots/progress.png" alt="Extraction progress window" width="420"> | <img src="ExtractlyUITests/Screenshots/successful_extraction.png" alt="Successfully extracted folder in Finder" width="420"> |
-
-### Demo Video
-
-[Watch Extractly in action](YOUR_VIDEO_LINK)
-
----
 
 ## The problem
 
