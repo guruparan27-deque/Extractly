@@ -23,15 +23,15 @@ A lightweight, native macOS menu-bar utility. Right-click a ZIP, choose **Extrac
 
 | Menu-bar popover | Settings |
 | :---: | :---: |
-| <img src="Extractly/ExtractlyUITests/Screenshots/menu_bar.png" alt="Extractly menu-bar popover showing Ready status, Settings and Quit options" width="420"> | <img src="Extractly/ExtractlyUITests/Screenshots/settings.png" alt="Extractly Settings window showing available preferences" width="420"> |
+| <img src="ExtractlyUITests/Screenshots/menu_bar.png" alt="Extractly menu-bar popover" width="420"> | <img src="ExtractlyUITests/Screenshots/settings.png" alt="Extractly Settings window" width="420"> |
 
 ### Extraction Workflow
 
 | Finder right-click menu | Choose a destination |
 | :---: | :---: |
-| <img src="Extractly/ExtractlyUITests/Screenshots/extractly_extract.png" alt="Finder context menu showing Extractly Extract To option" width="280"> | <img src="Extractly/ExtractlyUITests/Screenshots/folder_choose.png" alt="Native folder picker for choosing the extraction destination" width="480"> |
+| <img src="ExtractlyUITests/Screenshots/extractly_extract.png" alt="Finder context menu showing Extractly Extract To" width="280"> | <img src="ExtractlyUITests/Screenshots/folder_choose.png" alt="Native folder picker" width="480"> |
 | **Extraction progress** | **Extracted folder in Finder** |
-| <img src="Extractly/ExtractlyUITests/Screenshots/progress.png" alt="Extractly extraction progress window with progress bar and Cancel button" width="420"> | <img src="Extractly/ExtractlyUITests/Screenshots/successful_extraction.png" alt="Finder showing the successfully extracted folder" width="420"> |
+| <img src="ExtractlyUITests/Screenshots/progress.png" alt="Extraction progress window" width="420"> | <img src="ExtractlyUITests/Screenshots/successful_extraction.png" alt="Successfully extracted folder in Finder" width="420"> |
 
 ### Demo Video
 
