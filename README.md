@@ -326,5 +326,4 @@ Copyright © 2026 Extractly Contributors.
 - **Repository:** https://github.com/guruparan27-deque/Extractly
 - **Releases:** https://github.com/guruparan27-deque/Extractly/releases
 - **Issues:** https://github.com/guruparan27-deque/Extractly/issues
-- **Silicon Valley Buildathon / Devpost:** [TODO: add the submission link]
-- **Contact:** [TODO: add a maintainer contact]
+- **Contact:** guruparan07@gmail.com
