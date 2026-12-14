@@ -143,7 +143,7 @@ See [Building from source](#building-from-source).
 5. Watch the progress window. Click **Cancel** at any time; no partial files are left behind.
 6. When it finishes, the progress window shows the result, and — depending on your settings — the new folder is shown in Finder and a notification is posted.
 
-The output is a new folder named after the ZIP (for example `Photos.zip` → `Photos`, or `Photos 2` if `Photos` already exists).
+The output is a new folder named after the ZIP (for example `Photos.zip` → `Photos`, or `Photos 2` if `Photos ` already exists).
 
 **Menu bar.** Click the Extractly icon to see whether it is *Ready* or extracting, open **Settings…**, or **Quit Extractly**.
 
